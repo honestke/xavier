@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xavier Imports & Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<div class="announce">International Sourcing <i>|</i> UK Imports <i>|</i> Quality Products <i>|</i> Kenya Delivery</div>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <button class="icon burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+      <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <a class="logo" href="#home" aria-label="Xavier Imports & Shop home">
+      <span class="mark">X</span>
+      <span class="word">XAVIER<small>IMPORTS &amp; SHOP</small></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#cars">Cars</a><a href="#electronics">Electronics</a><a href="#appliances">Appliances</a><a href="#lifestyle">Lifestyle</a><a href="#import">Import on Request</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="tools">
+      <button class="icon" id="searchBtn" aria-label="Search products">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <button class="icon bagbtn" id="bagBtn" aria-label="Open shopping bag">
+        <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="count" id="bagCount">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<aside class="drawer" id="drawer" aria-label="Menu" hidden>
+  <div class="drawer-in">
+    <button class="icon close" data-close aria-label="Close menu"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <nav>
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#cars">Cars</a><a href="#electronics">Electronics</a><a href="#appliances">Appliances</a><a href="#lifestyle">Lifestyle</a><a href="#import">Import on Request</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</aside>
+
+<div class="search" id="search" hidden>
+  <div class="search-in">
+    <div class="search-row">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Search cars, phones, laptops, appliances…" autocomplete="off" aria-label="Search products">
+      <button class="icon" data-close aria-label="Close search"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div id="searchResults" class="search-results"></div>
+  </div>
+</div>
+
+<aside class="bag" id="bag" aria-label="Shopping bag" hidden>
+  <div class="bag-in">
+    <div class="bag-head"><h2>Your bag</h2><button class="icon" data-close aria-label="Close bag"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div id="bagBody" class="bag-body"></div>
+  </div>
+</aside>
+<div class="scrim" id="scrim" hidden></div>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="logo" href="#home"><span class="mark">X</span><span class="word">XAVIER<small>IMPORTS &amp; SHOP</small></span></a>
+      <p>Quality from Around the World. Vehicles, electronics, appliances and lifestyle products sourced in the UK and delivered in Kenya.</p>
+      <div class="social" id="social"></div>
+    </div>
+    <div><h3>Company</h3><a href="#help">About Xavier</a><a href="#contact">Contact</a><a href="#import">Our sourcing services</a></div>
+    <div><h3>Shop</h3><a href="#cars">Cars</a><a href="#electronics">Electronics</a><a href="#appliances">Home appliances</a><a href="#lifestyle">Lifestyle</a><a href="#shop">New arrivals</a></div>
+    <div><h3>Customer support</h3><a href="#help">How to order</a><a href="#import">Import on request</a><a href="#help">Delivery information</a><a href="#help">Payment information</a><a href="#help">Frequently asked questions</a></div>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 Xavier Imports &amp; Shop. All Rights Reserved.</span>
+    <span>Products shown are sample listings. Photos from <a href="https://unsplash.com">Unsplash</a>.</span>
+  </div>
+</footer>
+
+<a class="wa-float" id="waFloat" href="#contact" aria-label="Chat with Xavier on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M8.5 8.5c0 4 3 7 7 7l1.2-1.6-2.2-1-1 1c-1.2-.5-2.4-1.7-2.9-2.9l1-1-1-2.2z"/></svg>
+</a>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
