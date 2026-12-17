@@ -1,6 +1,6 @@
 # Xavier Imports & Shop
 
-**Live demo (storefront only, without the server):** https://my-portfolio-red-eight-32.vercel.app/xavier
+**Live site:** https://xavierimports.vercel.app
 
 An online store for a business that sources and imports cars, electronics, home appliances and lifestyle products from the UK to Kenya. It has a customer storefront, an admin dashboard and an API with M-Pesa payments.
 
