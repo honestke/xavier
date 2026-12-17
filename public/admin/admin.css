@@ -48,3 +48,4 @@ fieldset{border:1px solid var(--line);padding:14px 14px 2px;margin:0 0 14px}lege
 @media (max-width:700px){.grid2,.grid3{grid-template-columns:1fr}.kv{grid-template-columns:1fr}.top{gap:10px;padding:10px 14px}.hide-sm{display:none}h1{font-size:28px}}
 @media (max-width:700px){.top{display:grid;grid-template-columns:1fr auto}.tabs{grid-column:1/-1;grid-row:2;flex-wrap:nowrap;overflow-x:auto;margin:0 -14px;padding:0 8px}.tabs a{white-space:nowrap}}
 .thumb.none{display:grid;place-items:center;font-size:9px;color:var(--mute);text-align:center}
+.llogo{width:220px;display:block;margin:0 auto 6px}.lsub{text-align:center;color:#c6a04a;letter-spacing:.3em;text-transform:uppercase;font-size:11px;font-weight:700;margin:0 0 22px}.logo img{height:34px;width:auto}

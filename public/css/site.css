@@ -1,6 +1,6 @@
 /* XAVIER IMPORTS & SHOP — black, white and gold */
 :root{
-  color-scheme:light dark;
+  color-scheme:light;
   --black:#080808; --ink2:#141414; --gold:#c6a04a; --gold2:#e2c47e; --goldd:#9c7a2e;
   --bg:light-dark(#ffffff,#0d0d0d); --soft:light-dark(#f6f4ef,#151515); --ink:light-dark(#111111,#f2f0ea);
   --mute:light-dark(#5f5f5f,#a9a59b); --line:light-dark(#e6e2d8,#262626); --card:light-dark(#ffffff,#121212);
@@ -47,30 +47,33 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke
 /* announcement + nav */
 .announce{background:var(--gold);color:#0a0a0a;text-align:center;font:700 12px/1.3 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:9px 16px}
 .announce i{font-style:normal;opacity:.45;margin:0 8px}
-.nav{position:sticky;top:0;z-index:40;background:rgba(8,8,8,.96);color:#f4f1ea;border-bottom:1px solid #1f1f1f;backdrop-filter:blur(8px)}
+.nav{position:sticky;top:0;z-index:40;background:light-dark(rgba(255,255,255,.97),rgba(8,8,8,.96));color:var(--ink);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
 .nav-in{max-width:1280px;margin:0 auto;padding:0 max(4vw,16px);min-height:74px;display:flex;align-items:center;gap:24px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.logo .emb{height:46px;width:auto;display:block}
+.flogo{display:inline-block;margin-bottom:6px}.flogo img{width:min(260px,70vw);height:auto;display:block}
 .logo .mark{width:42px;height:42px;border:1.5px solid var(--gold);color:var(--gold);display:grid;place-items:center;font:600 26px var(--head)}
-.logo .word{font:600 24px/1 var(--head);letter-spacing:.16em;color:#fff}
-.logo small{display:block;font:700 10px var(--body);letter-spacing:.28em;color:var(--gold);margin-top:4px}
+.logo .word{font:600 24px/1 var(--head);letter-spacing:.16em;color:var(--ink)}
+.logo small{display:block;font:700 10px var(--body);letter-spacing:.28em;color:light-dark(var(--goldd),var(--gold));margin-top:4px}
 .links{display:flex;gap:22px}
-.links a{text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.06em;color:#d9d4c8;padding:8px 0;border-bottom:1px solid transparent;white-space:nowrap}
-.links a:hover,.links a[aria-current=page]{color:var(--gold2);border-color:var(--gold)}
+.links a{text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.06em;color:light-dark(#333,#d9d4c8);padding:8px 0;border-bottom:1px solid transparent;white-space:nowrap}
+.links a:hover,.links a[aria-current=page]{color:light-dark(var(--goldd),var(--gold2));border-color:var(--gold)}
 .tools{display:flex;gap:4px}
 .icon{width:44px;height:44px;display:grid;place-items:center;background:none;border:0;cursor:pointer;color:inherit;position:relative;border-radius:50%}
-.icon:hover{color:var(--gold2)}
+.icon:hover{color:light-dark(var(--goldd),var(--gold2))}
+.theme .sun{display:none}:root[data-theme=dark] .theme .sun{display:block}:root[data-theme=dark] .theme .moon{display:none}
 .burger{display:none}
 .count{position:absolute;top:4px;right:2px;min-width:19px;height:19px;padding:0 5px;border-radius:10px;background:var(--gold);color:#000;font:800 11px/19px var(--body);text-align:center}
 .count[data-n="0"]{display:none}
 @media(max-width:1180px){.links{display:none}.burger{display:grid}.logo{margin-right:auto}}
-@media(max-width:420px){.logo .word{font-size:20px;letter-spacing:.12em}.logo .mark{width:36px;height:36px;font-size:22px}.nav-in{gap:8px}}
+@media(max-width:420px){.logo .emb{height:34px}.logo .word{font-size:19px;letter-spacing:.12em}.logo .mark{width:36px;height:36px;font-size:22px}.nav-in{gap:8px}}
 
 /* overlays */
 .scrim{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:50}
-.drawer{position:fixed;inset:0 auto 0 0;width:min(340px,86vw);background:var(--black);color:#f4f1ea;z-index:60;padding:16px 24px;overflow:auto}
+.drawer{position:fixed;inset:0 auto 0 0;width:min(340px,86vw);background:var(--bg);color:var(--ink);z-index:60;padding:16px 24px;overflow:auto}
 .drawer nav{display:grid;margin-top:18px}
-.drawer nav a{text-decoration:none;font:600 26px var(--head);padding:12px 0;border-bottom:1px solid #222}
-.drawer nav a:hover{color:var(--gold2)}
+.drawer nav a{text-decoration:none;font:600 26px var(--head);padding:12px 0;border-bottom:1px solid var(--line)}
+.drawer nav a:hover{color:light-dark(var(--goldd),var(--gold2))}
 .search{position:fixed;inset:0;z-index:60;background:rgba(8,8,8,.97);color:#f4f1ea;overflow:auto}
 .search-in{max-width:860px;margin:0 auto;padding:clamp(24px,6vw,72px) 16px}
 .search-row{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--gold);padding-bottom:10px}

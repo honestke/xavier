@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="/favicon.png">
 <title>Admin · Xavier Imports & Shop</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -12,7 +13,8 @@
 <body>
 <div id="login" class="login" hidden>
   <form class="lbox" id="loginForm">
-    <div class="logo"><span class="mark">X</span><span><b>XAVIER</b><small>ADMIN</small></span></div>
+    <img class="llogo" src="/img/logo-dark.png" alt="Xavier Imports and Shop">
+    <p class="lsub">Admin sign-in</p>
     <label>Email<input name="email" type="email" autocomplete="username" required></label>
     <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
     <p class="err" id="loginErr" role="alert"></p>
@@ -23,7 +25,7 @@
 
 <div id="shell" class="shell" hidden>
   <header class="top">
-    <div class="logo"><span class="mark">X</span><span><b>XAVIER</b><small>ADMIN</small></span></div>
+    <div class="logo"><img src="/img/logo-emblem.png" alt="" height="34"><span><b>XAVIER</b><small>ADMIN</small></span></div>
     <nav class="tabs" id="tabs">
       <a href="#overview">Overview</a>
       <a href="#orders">Orders <i id="nOrders"></i></a>

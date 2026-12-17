@@ -744,6 +744,20 @@ function route() {
 }
 window.addEventListener('hashchange', route);
 
+/* ---------- light / dark switch (light unless the visitor picks dark) ---------- */
+function paintTheme() {
+  const dark = document.documentElement.dataset.theme === 'dark', b = $('#themeBtn');
+  b.setAttribute('aria-pressed', dark); b.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  document.querySelector('meta[name=theme-color]')?.setAttribute('content', dark ? '#080808' : '#ffffff');
+}
+$('#themeBtn').onclick = () => {
+  const dark = document.documentElement.dataset.theme !== 'dark';
+  if (dark) document.documentElement.dataset.theme = 'dark'; else delete document.documentElement.dataset.theme;
+  try { localStorage.setItem('xi-theme', dark ? 'dark' : 'light'); } catch (e) {}
+  paintTheme();
+};
+paintTheme();
+
 /* ---------- boot ---------- */
 function paintShell() {
   $('#social').innerHTML = socialHTML();
