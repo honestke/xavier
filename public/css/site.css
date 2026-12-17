@@ -347,3 +347,13 @@ details p{color:var(--mute);margin-top:10px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);background:var(--black);color:#fff;border-left:3px solid var(--gold);padding:14px 20px;z-index:70;transition:transform .3s;max-width:calc(100vw - 32px);font-size:15px}
 .toast.on{transform:translate(-50%,0)}
 .sample{display:inline-block;font-size:12px;color:var(--mute);border:1px dashed var(--line);padding:3px 8px;margin-top:10px}
+
+/* order tracking + checkout */
+.timeline{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:6px;counter-reset:st}
+.timeline li{counter-increment:st;font-size:13px;font-weight:600;color:var(--mute);padding-top:14px;border-top:3px solid var(--line);position:relative}
+.timeline li::before{content:counter(st);position:absolute;top:-14px;left:0;width:24px;height:24px;border-radius:50%;background:var(--bg);border:2px solid var(--line);display:grid;place-items:center;font-size:11px}
+.timeline li.done{color:var(--ink);border-color:var(--gold)}.timeline li.done::before{background:var(--gold);border-color:var(--gold);color:#080808;content:'✓'}
+.timeline li.now{color:var(--ink);border-color:var(--gold)}.timeline li.now::before{border-color:var(--gold);color:var(--gold)}
+.co{grid-template-columns:1fr;gap:12px}.co h3{font-size:26px}
+.btn:disabled{opacity:.6;cursor:progress}
+@media (max-width:600px){.timeline{grid-template-columns:1fr;gap:14px}.timeline li{border-top:0;border-left:3px solid var(--line);padding:2px 0 2px 34px}.timeline li::before{top:0;left:-14px}}

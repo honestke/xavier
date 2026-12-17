@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin · Xavier Imports & Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form class="lbox" id="loginForm">
+    <div class="logo"><span class="mark">X</span><span><b>XAVIER</b><small>ADMIN</small></span></div>
+    <label>Email<input name="email" type="email" autocomplete="username" required></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+    <p class="err" id="loginErr" role="alert"></p>
+    <button class="btn gold wide" type="submit">Sign in</button>
+    <a class="back" href="/">← Back to the shop</a>
+  </form>
+</div>
+
+<div id="shell" class="shell" hidden>
+  <header class="top">
+    <div class="logo"><span class="mark">X</span><span><b>XAVIER</b><small>ADMIN</small></span></div>
+    <nav class="tabs" id="tabs">
+      <a href="#overview">Overview</a>
+      <a href="#orders">Orders <i id="nOrders"></i></a>
+      <a href="#requests">Requests <i id="nRequests"></i></a>
+      <a href="#products">Products</a>
+      <a href="#settings">Settings</a>
+    </nav>
+    <div class="who"><a href="/" target="_blank" rel="noopener">View shop</a><button class="link" id="logout">Sign out</button></div>
+  </header>
+  <main id="view" class="view"></main>
+</div>
+
+<div id="modal" class="modal" hidden><div class="mbox" role="dialog" aria-modal="true"><button class="x" data-close aria-label="Close">×</button><div id="mbody"></div></div></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="/admin/admin.js"></script>
+</body>
+</html>
