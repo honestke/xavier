@@ -4,6 +4,3 @@ data/
 .env.*
 !.env.example
 .vercel/
-
-.vercel
-.env*
